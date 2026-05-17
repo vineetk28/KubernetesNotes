@@ -1,0 +1,8 @@
+Node selectors help pods select which nodes they want to be scheduled on.
+If say, we define a key value node selector like node: large , it would help pod to be scheduled 
+on a node , having the labels node: large.
+However, if we want to have more advanced node selection, node selector would not
+suffice.
+Now , what are those advanced node selection. Say, we want pods to be run on 
+nodes which are both either large or medium or nodes which are not small.
+For such cases, Node Affinity comes into picture.

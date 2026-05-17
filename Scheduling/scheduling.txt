@@ -6,3 +6,16 @@ suffice.
 Now , what are those advanced node selection. Say, we want pods to be run on 
 nodes which are both either large or medium or nodes which are not small.
 For such cases, Node Affinity comes into picture.
+
+Example of Node Selector:
+
+apiVersion: v1
+kind: Pod
+metadata:
+ name: nginx
+spec:
+ containers:
+ - name: nginx
+   image: nginx
+ nodeSelector:
+   disktype: ssd
